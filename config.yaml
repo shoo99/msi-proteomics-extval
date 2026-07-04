@@ -1,0 +1,10 @@
+# MSI 상태 예측 — 자궁내막(학습) → 대장(외부검증)
+data:
+  train: data/endometrial      # CPTAC UCEC (ucec_cptac_2020)
+  external: data/colon         # CPTAC COAD (coad_cptac_2019)
+positive: "MSI-H"              # 양성 클래스 (vs MSS)
+max_missing_frac: 0.30         # 코호트별 결측 >30% 단백질 제거
+seed: 42
+mmr_genes: [MLH1, MSH2, MSH6, PMS2, EPCAM]   # 생물학 sanity: MSI-H = MMR 결핍 → 낮을 것
+models_dir: models
+results_dir: results

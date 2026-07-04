@@ -1,0 +1,13 @@
+# 원자료(CPTAC/cBioPortal) 재배포 방지 — repo 미포함
+data/
+
+# 모델 바이너리(재생성 가능)는 제외 / results(그림·지표)는 커밋
+models/
+*.joblib
+*.pkl
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
